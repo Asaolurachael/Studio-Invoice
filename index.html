@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Invoice</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f9f9f9;
+  }
+  .invoice-box {
+    max-width: 900px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 40px;
+    border: 1px solid #eee;
+    box-shadow: 0 2px 8px rgba(0,0,0,.1);
+  }
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  .logo h2 {
+    margin: 0;
+    color: #1f5fa4;
+  }
+  .logo p {
+    margin: 2px 0;
+    font-size: 13px;
+    color: #555;
+  }
+  .title {
+    text-align: right;
+  }
+  .title h1 {
+    margin: 0;
+    color: #1f5fa4;
+    font-size: 32px;
+  }
+  .title p {
+    margin: 2px 0;
+    font-size: 13px;
+    color: #333;
+  }
+  hr {
+    border: none;
+    border-top: 2px solid #1f5fa4;
+    margin: 15px 0;
+  }
+  .info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+  }
+  .info p {
+    margin: 2px 0;
+    font-size: 14px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+  }
+  table th, table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    font-size: 14px;
+  }
+  table th {
+    background: #1f5fa4;
+    color: #fff;
+  }
+  table tr:nth-child(even) td {
+    background: #f2f7fc;
+  }
+  .totals {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+  }
+  .totals table {
+    width: 300px;
+    border: none;
+  }
+  .totals td {
+    padding: 8px;
+    font-size: 14px;
+  }
+  .totals .grand {
+    font-weight: bold;
+    background: #eaf2ff;
+  }
+  .boxes {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+  }
+  .box {
+    border: 2px solid #1f5fa4;
+    width: 45%;
+  }
+  .box h4 {
+    background: #1f5fa4;
+    color: #fff;
+    margin: 0;
+    padding: 8px;
+    font-size: 14px;
+  }
+  .box p {
+    padding: 10px;
+    margin: 0;
+    font-size: 14px;
+  }
+  .terms {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #444;
+  }
+  .signature {
+    margin-top: 30px;
+    text-align: right;
+  }
+  .signature p {
+    margin: 3px 0;
+  }
+  .footer {
+    border-top: 2px solid #1f5fa4;
+    margin-top: 20px;
+    padding-top: 10px;
+    display: flex;
+    justify-content: space-around;
+    font-size: 13px;
+    color: #333;
+  }
+</style>
+</head>
+<body>
+  <div class="invoice-box">
+    <div class="header">
+      <div class="logo">
+        <h2>STUDIO SHODWE</h2>
+        <p>CREATIVE AGENCY</p>
+      </div>
+      <div class="title">
+        <h1>INVOICE</h1>
+        <p>REALLYGREATSITE.COM</p>
+      </div>
+    </div>
+    <hr>
+    <div class="info">
+      <div>
+        <p><strong>Invoice to:</strong></p>
+        <p>Ketut Susilo</p>
+        <p>123-456-7890</p>
+        <p>hello@reallygreatsite.com</p>
+        <p>123 Anywhere St., Any City</p>
+      </div>
+      <div>
+        <p><strong>Invoice no:</strong> 12345</p>
+        <p><strong>Date:</strong> 25 June 2022</p>
+      </div>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>NO</th>
+          <th>DESCRIPTION</th>
+          <th>QTY</th>
+          <th>PRICE</th>
+          <th>TOTAL</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>Logo Design</td><td>5</td><td>$100</td><td>$500</td></tr>
+        <tr><td>2</td><td>Website Design</td><td>2</td><td>$800</td><td>$1600</td></tr>
+        <tr><td>3</td><td>Brand Design</td><td>3</td><td>$300</td><td>$900</td></tr>
+        <tr><td>4</td><td>Banner Design</td><td>2</td><td>$300</td><td>$600</td></tr>
+        <tr><td>5</td><td>Flyer Design</td><td>2</td><td>$400</td><td>$800</td></tr>
+        <tr><td>6</td><td>Social Media Template</td><td>10</td><td>$50</td><td>$500</td></tr>
+        <tr><td>7</td><td>Name Card</td><td>15</td><td>$25</td><td>$750</td></tr>
+        <tr><td>8</td><td>Web Developer</td><td>2</td><td>$1000</td><td>$2000</td></tr>
+      </tbody>
+    </table>
+    <div class="totals">
+      <table>
+        <tr><td>Sub Total :</td><td>$7,650</td></tr>
+        <tr><td>Tax 15%:</td><td>$1,148</td></tr>
+        <tr class="grand"><td>Grand Total :</td><td>$8,798</td></tr>
+      </table>
+    </div>
+    <div class="boxes">
+      <div class="box">
+        <h4>PAYMENT METHOD :</h4>
+        <p>Bank Name : Borcelle<br>Account Number : 123-456-7890</p>
+      </div>
+      <div class="box">
+        <h4>GRAND TOTAL :</h4>
+        <p>$8,798</p>
+      </div> 
+    </div>
+    <div class="terms">
+      <p><strong>Term and Conditions :</strong></p>
+      <p>Please send payment within 30 days of receiving this invoice. There will be 10% interest charge per month on late invoice.</p>
+    </div>
+    <div class="signature">
+      <p>Henrietta Mitchell</p>
+      <p><strong>Administrator</strong></p>
+    </div>
+    <div class="footer">
+      <p>📞 123-456-7890</p>
+      <p>✉ hello@reallygreatsite.com</p>
+      <p>📍 123 Anywhere St.</p>
+    </div>
+  </div>
+</body>
+</html>
